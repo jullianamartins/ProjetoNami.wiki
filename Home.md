@@ -9,18 +9,18 @@ Desenvolvido para crianças entre 3 a 6 anos, embora possa ser utilizada por out
 
 ## Colaboradores
 - Victor Hugo Albuquerque
-** Orientador
+Orientador
 - Juliana Martins de Oliveira
-** Game Design
-** Roteiro
-** Desenvolvimento
-** Modelagem
-** Animação
+Game Design
+Roteiro
+Desenvolvimento
+Modelagem
+Animação
 - José Clailton Menezes Jorge
-** Desenvolvimento
+Desenvolvimento
 - Cristtiano Pinto
-** Modelagem
-** Animação
+Modelagem
+Animação
 
 
 
