@@ -7,6 +7,22 @@ As atividades abordadas são atividades simples e lúdicas que instigam a cogni�
 ## Faixa Etária
 Desenvolvido para crianças entre 3 a 6 anos, embora possa ser utilizada por outras idades
 
+## Colaboradores
+- Victor Hugo Albuquerque
+* Orientador
+- Juliana Martins de Oliveira
+* Game Design
+* Roteiro
+* Desenvolvimento
+* Modelagem
+* Animação
+- José Clailton Menezes Jorge
+* Desenvolvimento
+- Cristtiano Pinto
+* Modelagem
+* Animação
+
+
 
 
 
